@@ -16,5 +16,14 @@ services:
       timeout: 5s
       retries: 5
       start_period: 30s
+
+  api:
+    build:
+      context: ./api
+      dockerfile: Dockerfile
+    container_name: api
+    ports:
+      - "8000:8000"
 volumes:
   postgres_data:
+

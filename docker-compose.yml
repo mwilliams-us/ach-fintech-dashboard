@@ -24,6 +24,14 @@ services:
     container_name: api
     ports:
       - "8000:8000"
+
+  web:
+    build:
+      context: ./ui
+      dockerfile: Dockerfile
+    container_name: web
+    ports:
+      - "3000:80"
 volumes:
   postgres_data:
 

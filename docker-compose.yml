@@ -4,3 +4,15 @@ services:
     container_name: cloudbeaver
     ports:
       - "8080:8978"
+
+  postgres:
+    image: postgres:16
+    container_name: postgres
+    environment:
+      POSTGRES_DB: ach_dashboard
+      POSTGRES_USER: ff_admin
+      POSTGRES_PASSWORD: FuturisticFinTech2026!
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+volumes:
+  postgres_data:

@@ -8,10 +8,6 @@ services:
   postgres:
     image: postgres:16
     container_name: postgres
-    environment:
-      POSTGRES_DB: ach_dashboard
-      POSTGRES_USER: ff_admin
-      POSTGRES_PASSWORD: FuturisticFinTech2026!
     volumes:
       - postgres_data:/var/lib/postgresql/data
     healthcheck:

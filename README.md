@@ -46,5 +46,14 @@ Requires Docker.
 - Container health checks (`pg_isready`) for honest readiness signaling
 - CORS restricted to exact origin and GET-only (principle of least privilege)
 
+## Credits & attribution
+
 Built while working through *Build Financial Software with Generative AI (From
-Scratch)* by Christopher Kardell and Mark Brouwer (Manning).
+Scratch)* by Christopher Kardell and Mark Brouwer (Manning) — a hands-on guide
+to modernizing an ACH payment system across agile sprints.
+
+Where the book's authors reached for ChatGPT and GitHub Copilot, this project
+was built with [Lumo](https://lumo.proton.me), Proton's AI assistant — pair-
+programmed step by step, with plenty of "trust but verify" along the way.
+Thanks to Proton for building an AI collaborator that respects both privacy
+and pedagogy.

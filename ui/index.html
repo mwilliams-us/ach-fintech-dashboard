@@ -2,9 +2,25 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>ACH Dashboard</title>
+    <title>Health Check</title>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
 </head>
 <body>
-    <h2>Hello from the ACH Dashboard!</h2>
+    <h2>Health Check</h2>
+    <ul id="healthStatus"></ul>
+    <script>
+        // The URL for the API endpoint
+        const apiUrl = 'http://localhost:8000/health/status';
+
+        // Use D3 to fetch the data from the API
+        d3.json(apiUrl).then(data => {
+            d3.select("#healthStatus")
+                .selectAll("li")
+                .data(data)
+                .enter()
+                .append("li")
+                .text(d => `${d.id} (${d.status})`);
+        });
+    </script>
 </body>
 </html>

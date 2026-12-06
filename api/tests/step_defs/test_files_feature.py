@@ -19,6 +19,8 @@ def when_http_request_to_endpoint(
 ):
     if http_request_type == "GET":
         response = client.get(endpoint)
+    elif http_request_type == "POST":
+        response = client.post(endpoint, json={"file": "File_4"})
     else:
         raise NotImplementedError
     api_response["data"] = response
